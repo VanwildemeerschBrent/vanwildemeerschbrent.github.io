@@ -1,0 +1,1 @@
+var e=``+new URL(`../assets/brent-profile-picture.DH-8SdOj.webp`,import.meta.url).href;export{e as t};
