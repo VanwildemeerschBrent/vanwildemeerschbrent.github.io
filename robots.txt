@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://brentvanwildemeersch.com/sitemap.xml
+# LLM-friendly summary of this site: https://brentvanwildemeersch.com/llms.txt

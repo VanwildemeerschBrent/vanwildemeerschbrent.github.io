@@ -1,6 +1,9 @@
 {
-	"name": "",
-	"short_name": "",
+	"name": "Brent Vanwildemeersch",
+	"short_name": "Brent V.",
+	"description": "Portfolio, resume and articles of Brent Vanwildemeersch, software engineering consultant in Brussels.",
+	"start_url": "/",
+	"lang": "en",
 	"icons": [
 		{
 			"src": "/android-chrome-192x192.png",

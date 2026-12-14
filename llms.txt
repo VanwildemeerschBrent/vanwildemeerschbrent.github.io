@@ -1,0 +1,49 @@
+# Brent Vanwildemeersch
+
+> Brent Vanwildemeersch is a Software Engineering Consultant based in Brussels, Belgium, with 9+ years of experience building scalable web applications. He holds an MSc in Business Administration (MBA) from Solvay Business School (Vrije Universiteit Brussel) and works at the intersection of software engineering, technical architecture and business strategy. This is his personal website: portfolio, resume and blog.
+
+## Key facts
+
+- Name: Brent Vanwildemeersch
+- Role: Software Engineering Consultant at Positive Thinking Company (since September 2020), working as a Software Engineer for Easyfairs (since November 2020)
+- Location: Brussels, Belgium
+- Experience: software engineering since 2017 (full stack, frontend, WordPress, technical consulting)
+- Education: MSc Business Administration, Solvay Business School (VUB), Brussels; BSc Media and Communication Technologies (Computer Science), Hogeschool West-Vlaanderen, Kortrijk
+- Certifications: Professional Scrum Master I (PSM I) and Professional Scrum Developer I (PSD I), Scrum.org
+- Languages: Dutch (native), English (fluent), French (proficient)
+- Expertise: JavaScript and TypeScript, React, React Native, Vue.js, Angular, PHP, WordPress theme and plugin development, API integrations, automated testing, technical architecture, technical consulting, Agile and Scrum, business strategy, SEO
+- Interested in: roles in software engineering, technical consulting, solution architecture and digital transformation; founding, joining or advising ventures as a product leader or consultant
+
+## About
+
+Brent combines hands-on engineering with business training in strategy, leadership and innovation. He helps organizations turn complex requirements into maintainable, user-focused digital products, and connects engineering decisions to commercial outcomes, from optimizing code to shaping product strategy.
+
+## Experience
+
+- Software Engineer, Easyfairs (for Positive Thinking Company), Brussels, November 2020 to present: proprietary product development, automated testing, collaboration with backend, DevOps and security teams, and WordPress theme and plugin customization and maintenance.
+- Software Engineering Consultant, Positive Thinking Company, Brussels, September 2020 to present: defines project requirements with clients, gives strategic recommendations on software delivery, and runs internal workshops and training.
+- Full Stack Developer, Ocular, Zwevezele (Belgium), July 2017 to August 2020: built custom CMS platforms, immersive audio-visual features and bespoke software solutions.
+- Mobile App Developer (intern), University of the Western Cape, Cape Town (South Africa): built a university app for campus communities, mentored computer science students and taught Java to high school students.
+
+## Pages
+
+- [Home](https://brentvanwildemeersch.com/): introduction, about, blog, insights and Dev.to articles
+- [Resume](https://brentvanwildemeersch.com/resume): full resume with employment history, education, skills, certifications and languages
+- [Resume (PDF)](https://brentvanwildemeersch.com/internal/immutable/assets/resume-brent-vanwildemeersch.NfVleaFP.pdf): downloadable resume
+
+## Blog: engineering
+
+Articles on web development and technology.
+
+- [Building a Modern Portfolio with SvelteKit](https://brentvanwildemeersch.com/blog/building-modern-portfolio-sveltekit): Learn how I built my portfolio using SvelteKit, TailwindCSS, and modern web development practices for optimal performance. (Published 2025-11-20; topics: svelte, web-dev, portfolio)
+- [Optimizing Web Performance: A Practical Guide](https://brentvanwildemeersch.com/blog/optimizing-web-performance): Practical tips and techniques for improving web performance, from image optimization to lazy loading strategies. (Published 2025-11-18; topics: performance, web-dev, optimization)
+
+## Contact and profiles
+
+- [LinkedIn](https://www.linkedin.com/in/brent-vanwildemeersch/): preferred contact channel for professional enquiries
+- [GitHub](https://github.com/VanwildemeerschBrent)
+- [Dev.to](https://dev.to/vanwildemeerschbrent): technical articles and tutorials
+
+## Optional
+
+- [Sitemap](https://brentvanwildemeersch.com/sitemap.xml)
