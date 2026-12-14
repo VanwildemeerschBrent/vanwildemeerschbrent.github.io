@@ -1,11 +1,11 @@
 # Brent Vanwildemeersch
 
-> Brent Vanwildemeersch is a Software Engineering Consultant based in Brussels, Belgium, with 9+ years of experience building scalable web applications. He holds an MSc in Business Administration (MBA) from Solvay Business School (Vrije Universiteit Brussel) and works at the intersection of software engineering, technical architecture and business strategy. This is his personal website: portfolio, resume and blog.
+> Brent Vanwildemeersch is a Senior Software Engineering Consultant & Technology Strategist based in Brussels, Belgium, with 9+ years of experience building scalable web applications. He holds an MSc in Business Administration (MBA) from Solvay Business School (Vrije Universiteit Brussel) and works at the intersection of software engineering, technical architecture and business strategy. This is his personal website: portfolio, resume and blog.
 
 ## Key facts
 
 - Name: Brent Vanwildemeersch
-- Role: Software Engineering Consultant at Positive Thinking Company (since September 2020), working as a Software Engineer for Easyfairs (since November 2020)
+- Role: Senior Software Engineering Consultant & Technology Strategist at Positive Thinking Company (since September 2020), working as a Software Engineer for Easyfairs (since November 2020)
 - Location: Brussels, Belgium
 - Experience: software engineering since 2017 (full stack, frontend, WordPress, technical consulting)
 - Education: MSc Business Administration, Solvay Business School (VUB), Brussels; BSc Media and Communication Technologies (Computer Science), Hogeschool West-Vlaanderen, Kortrijk
