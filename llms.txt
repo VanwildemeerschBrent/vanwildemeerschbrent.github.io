@@ -29,7 +29,7 @@ Brent combines hands-on engineering with business training in strategy, leadersh
 
 - [Home](https://brentvanwildemeersch.com/): introduction, about, blog, insights and Dev.to articles
 - [Resume](https://brentvanwildemeersch.com/resume): full resume with employment history, education, skills, certifications and languages
-- [Resume (PDF)](https://brentvanwildemeersch.com/internal/immutable/assets/resume-brent-vanwildemeersch.NfVleaFP.pdf): downloadable resume
+- [Resume (PDF)](https://brentvanwildemeersch.com/resume-brent-vanwildemeersch.pdf): downloadable resume
 
 ## Blog: engineering
 
